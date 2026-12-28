@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" role="img" aria-label="Olist Marketplace Analytics">
+<rect width="840" height="240" rx="8" fill="#062f2b"/>
+<rect width="840" height="8" fill="#5eead4"/>
+<text x="420" y="66" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#effdfa">Olist Marketplace Analytics</text>
+<text x="420" y="96" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#a7cfc8">SQL analysis and Power BI reporting on Brazilian e-commerce orders</text>
+<text x="130" y="160" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#5eead4">99,441</text>
+<text x="130" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#a7cfc8">orders</text>
+<text x="323" y="160" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#5eead4">62%</text>
+<text x="323" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#a7cfc8">revenue from top 10 categories</text>
+<text x="516" y="160" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#5eead4">8.1%</text>
+<text x="516" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#a7cfc8">late deliveries</text>
+<text x="709" y="160" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#5eead4">2.57 vs 4.29</text>
+<text x="709" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#a7cfc8">review score: late vs on time</text>
+<text x="420" y="220" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#a7cfc8">Project by Amit Kumar Behera</text>
+</svg>

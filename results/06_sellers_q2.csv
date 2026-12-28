@@ -1,0 +1,5 @@
+performance_tier,seller_count,avg_cancellation_rate,avg_review_score,total_revenue,pct_revenue
+Average,2592,0.25,4.27,6834617.87,50.29
+Good Performer,89,0.18,4.09,3495803.90,25.72
+Top Performer,28,0.39,4.20,2802304.95,20.62
+Underperformer,386,17.11,1.94,458916.98,3.38
